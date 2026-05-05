@@ -16,7 +16,7 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:8080/shorten", {
+      const response = await fetch("https://url-shortener-backend-xc8q.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
